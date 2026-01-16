@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reviews | Café webify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2 class="logo">Café webify</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+  </ul>
+</nav>
+
+<section class="reviews">
+  <h1>Customer Reviews</h1>
+
+  <button id="adminBtn" class="admin-btn">Admin Login</button>
+
+  <form id="reviewForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <textarea id="comment" placeholder="Your Review" required></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="reviewsList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
